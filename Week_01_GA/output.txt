@@ -1,0 +1,10 @@
+Name: Arushi Dhar
+USN: 1BF24CS064
+Application: Engineering Design - Beam Optimization
+Dimensions: 7 18 mm; Moment: 9000 N mm
+Allowable stress: 140 N/mm^2
+Population, generations, mutation, crossover: 19 10 0.2 0.3
+Optimal design result
+Width: 7.92 mm; Height: 7.00 mm
+Cross-sectional area: 55.46 mm^2
+Bending stress: 139.10 N/mm^2

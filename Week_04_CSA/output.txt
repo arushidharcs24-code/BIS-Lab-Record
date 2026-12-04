@@ -1,0 +1,5 @@
+Name: Arushi Dhar
+USN: 1BF24CS064
+Application: Network Routing
+Best route: A -> B -> D -> F -> G -> H
+Cost: 18

@@ -1,0 +1,6 @@
+Name: Arushi Dhar
+USN: 1BF24CS064
+Application: Sphere Function Optimization
+Global best position: [ 1.00772672e-07 -1.40406848e-08]
+Minimum fitness: 1.035227225136269e-14
+Total iterations: 100
